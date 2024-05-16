@@ -8,6 +8,7 @@ Code for operating a two solenoid pinball flipper mechanism with Arduino.
 Plays sound from the SD card on startup.
 
 pins(Arduino Mega): 
+
     Chip select for SD card: digital pin 53
     MOSI for SD card: digital pin 51
     SCK for SD card: digital pin 52
