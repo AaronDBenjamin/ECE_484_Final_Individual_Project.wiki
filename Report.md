@@ -53,6 +53,8 @@ Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
 
 Speaker is attached to the top of the scoreboard and plays sound effects on game start.
 
+Sounds were to play when points are scored or interactions occurred on playfield but this feature was cut due to time constraints.
+
 ![IMG_20240516_134137093](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/0f90f78e-3742-4aaf-9e43-1f5240c03f07)
 
 
