@@ -41,4 +41,7 @@ Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
 
 "Flipper input" is attached to Sanwa OBSF 24mm Arcade Button with 5v power.
 
+!IMPORTANT!
+    Place flyback diode In parallel with solenoid.
+
 
