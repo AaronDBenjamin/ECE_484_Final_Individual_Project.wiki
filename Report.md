@@ -34,6 +34,9 @@ pins(Arduino Mega):
     Speaker pin: digital pin 11
 
 Solenoids used are JF-0630B 24V solenoids.
+![IMG_20240516_132148536](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/39216232-bf46-4d6e-ba2c-103d2d017e07)
+![IMG_20240516_132148536](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/39216232-bf46-4d6e-ba2c-103d2d017e07)
+
 
 Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
 
