@@ -25,4 +25,5 @@ pins(Arduino Mega):
 Solenoids used are JF-0630B 24V solenoids.
 
 Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
+
 "Flipper output" controls relay with 5V signal.
