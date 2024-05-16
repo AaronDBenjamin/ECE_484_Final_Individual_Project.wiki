@@ -51,5 +51,9 @@ Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
     Place flyback diode In parallel with solenoid.
 ![IMG_20240516_132254126C](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/60b5e3d5-d0f2-4caa-b02f-b819ba8003d9)
 
+Speaker is attached to the top of the scoreboard and plays sound effects on game start.
+
+![IMG_20240516_134137093](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/0f90f78e-3742-4aaf-9e43-1f5240c03f07)
+
 
 
