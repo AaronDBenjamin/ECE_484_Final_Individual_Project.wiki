@@ -2,6 +2,16 @@
 Dependencies: SD.h
               TMRpcm.h
 
+Material:
+    2 X 3D Printed Pinball Flippers.
+    2 X JF-0630B 24V solenoids
+    2 X SRD-05VDC-SL-C relay
+    1 X Arduino Mega
+    2 X Sanwa OBSF 24mm Arcade Button
+    1 X 3-Watt 8-Ohm-JST-PH2.0 Speaker
+    1 X Micro SD card formatted to FAT32
+    1 X HiLetgo Micro SD Card Adaper
+
 For use with Arduino Mega.
 
 Code for operating a two solenoid pinball flipper mechanism with Arduino.
@@ -26,4 +36,8 @@ Solenoids used are JF-0630B 24V solenoids.
 
 Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
 
-"Flipper output" controls relay with 5V signal.
+"Flipper output" toggles relay with 5V signal.
+
+"Flipper input" is attached to Sanwa OBSF 24mm Arcade Button with 5v power.
+
+
