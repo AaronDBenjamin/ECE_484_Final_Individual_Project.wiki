@@ -35,10 +35,10 @@ pins(Arduino Mega):
 
 Solenoids used are JF-0630B 24V solenoids.
 ![IMG_20240516_132148536](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/39216232-bf46-4d6e-ba2c-103d2d017e07)
-![IMG_20240516_132148536](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/39216232-bf46-4d6e-ba2c-103d2d017e07)
-
 
 Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
+![IMG_20240516_132254126](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/36434f1e-98cc-4c3e-b7fc-ce2b01b8b58c)
+
 
 "Flipper output" toggles relay with 5V signal.
 
