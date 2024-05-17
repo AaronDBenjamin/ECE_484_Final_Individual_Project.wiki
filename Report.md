@@ -1,9 +1,9 @@
 # Pinball Flippers and Sound Effects
 Dependencies: 
 
-    SD.h - for interfacing with SD card
+    SD.h //interfacing with SD card
 
-    TMRpcm.h - library for playing sounds though speaker
+    TMRpcm.h //library for playing sounds through the speaker
 
 Material:
 
@@ -14,7 +14,7 @@ Material:
     2 X Sanwa OBSF 24mm Arcade Button
     1 X 3-Watt 8-Ohm-JST-PH2.0 Speaker
     1 X Micro SD card formatted to FAT32
-    1 X HiLetgo Micro SD Card Adaper
+    1 X HiLetgo Micro SD Card Adapter
 
 For use with Arduino Mega.
 
@@ -36,7 +36,7 @@ pins(Arduino Mega):
 
     Speaker pin: digital pin 11
 
-Solenoids used are JF-0630B 24V solenoids.
+The solenoids used are JF-0630B 24V solenoids.
 ![IMG_20240516_132148536](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/39216232-bf46-4d6e-ba2c-103d2d017e07)
 
 Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
@@ -49,9 +49,7 @@ Solenoids are powered by 24V DC supply through a SRD-05VDC-SL-C relay.
 ![IMG_20240516_132203379](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/c3c87271-6a63-4ef9-8318-6ee285b6c622)
 ![IMG_20240516_132208084](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/ca685365-bf0d-4bb4-b40f-ad6e543c4a91)
 
-
-!IMPORTANT!
-    Place flyback diode In parallel with solenoid.
+Place a flyback diode In parallel with each solenoid.
 ![IMG_20240516_132254126C](https://github.com/AaronDBenjamin/ECE_484_Final_Individual_Project/assets/157989230/60b5e3d5-d0f2-4caa-b02f-b819ba8003d9)
 
 Speaker is attached to the top of the scoreboard and plays sound effects on game start.
