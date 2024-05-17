@@ -1,7 +1,8 @@
 # Pinball Flippers and Sound Effects
-Dependencies: SD.h
+Dependencies: 
+    SD.h
 
-              TMRpcm.h
+    TMRpcm.h
 
 Material:
 
