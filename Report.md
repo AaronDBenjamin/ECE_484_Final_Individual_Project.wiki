@@ -1,9 +1,9 @@
 # Pinball Flippers and Sound Effects
 Dependencies: 
 
-    SD.h
+    SD.h - for interfacing with SD card
 
-    TMRpcm.h
+    TMRpcm.h - library for playing sounds though speaker
 
 Material:
 
